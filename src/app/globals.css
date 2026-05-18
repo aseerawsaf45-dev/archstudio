@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-arch-blue: #071B34;
+  --color-electric-blue: #2D7FF9;
+  --color-midnight: #04101F;
+  --color-concrete: #D9E1EA;
+  --color-steel: #5D7896;
+  --color-smoke: #F7F9FC;
+}
+
+@layer base {
+  :root {
+    --background: #04101F;
+    --foreground: #F7F9FC;
+  }
+  
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    overflow-x: hidden;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Lenis smooth scroll */
+  html.lenis, html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  .lenis.lenis-smooth iframe {
+    pointer-events: none;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(45, 127, 249, 0.5);
+  }
+  
+  .glass-panel {
+    background: rgba(7, 27, 52, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(45, 127, 249, 0.1);
+  }
+  
+  .clip-diagonal {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%);
+  }
+}
