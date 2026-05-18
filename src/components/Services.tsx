@@ -42,7 +42,7 @@ export default function Services() {
       <div className="absolute inset-0 bg-[linear-gradient(rgba(93,120,150,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(93,120,150,0.05)_1px,transparent_1px)] bg-[size:100px_100px] pointer-events-none"></div>
 
       <div className="container mx-auto relative z-10">
-        <h2 className="font-space-grotesk text-4xl md:text-5xl text-white uppercase tracking-tighter mb-16 text-center">
+        <h2 className="font-oswald text-4xl md:text-5xl text-white uppercase tracking-tighter mb-16 text-center">
           Our <span className="text-electric-blue">Expertise</span>
         </h2>
 
@@ -60,12 +60,12 @@ export default function Services() {
                 
                 <div className="relative z-10 flex justify-between items-start">
                   <Icon className="w-10 h-10 text-steel group-hover:text-electric-blue transition-colors duration-300" strokeWidth={1} />
-                  <span className="text-steel font-space-grotesk">{service.id}</span>
+                  <span className="text-steel font-oswald">{service.id}</span>
                 </div>
                 
                 <div className="relative z-10">
                   <div className="w-0 h-[2px] bg-electric-blue mb-4 group-hover:w-12 transition-all duration-500"></div>
-                  <h3 className="font-space-grotesk text-2xl text-white uppercase tracking-wider">
+                  <h3 className="font-oswald text-2xl text-white uppercase tracking-wider">
                     {service.title}
                   </h3>
                 </div>

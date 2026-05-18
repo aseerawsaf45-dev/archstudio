@@ -54,7 +54,7 @@ export default function About() {
       <div className="container mx-auto">
         <h2 
           ref={textRef}
-          className="font-space-grotesk text-4xl md:text-6xl lg:text-8xl text-white max-w-5xl leading-tight font-light mix-blend-difference z-20 relative"
+          className="font-oswald text-4xl md:text-6xl lg:text-8xl text-white max-w-5xl leading-tight font-light mix-blend-difference z-20 relative"
         >
           &quot;We design spaces that shape human experience.&quot;
         </h2>
@@ -76,8 +76,8 @@ export default function About() {
             {philosophies.map((phil) => (
               <div key={phil.num} className="phil-block border-l border-steel/30 pl-8 relative group">
                 <div className="absolute left-0 top-0 w-[2px] h-0 bg-electric-blue transition-all duration-500 group-hover:h-full"></div>
-                <span className="text-steel font-space-grotesk text-xl">{phil.num}</span>
-                <h4 className="text-white text-2xl font-semibold mt-2 mb-3 font-space-grotesk tracking-wide uppercase">{phil.title}</h4>
+                <span className="text-steel font-oswald text-xl">{phil.num}</span>
+                <h4 className="text-white text-2xl font-semibold mt-2 mb-3 font-oswald tracking-wide uppercase">{phil.title}</h4>
                 <p className="text-concrete font-light leading-relaxed max-w-md">{phil.desc}</p>
               </div>
             ))}

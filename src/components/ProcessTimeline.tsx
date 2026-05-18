@@ -43,7 +43,7 @@ export default function ProcessTimeline() {
   return (
     <section id="process" ref={sectionRef} className="bg-arch-blue h-screen flex flex-col justify-center overflow-hidden relative">
       <div className="absolute top-32 left-12 md:left-24 z-10">
-        <h2 className="font-space-grotesk text-4xl md:text-5xl text-white uppercase tracking-tighter">
+        <h2 className="font-oswald text-4xl md:text-5xl text-white uppercase tracking-tighter">
           Studio <span className="text-electric-blue">Process</span>
         </h2>
         <p className="text-steel mt-2 tracking-widest uppercase text-sm">Our Methodology</p>
@@ -63,8 +63,8 @@ export default function ProcessTimeline() {
               <div className="w-2 h-2 rounded-full bg-electric-blue group-hover:scale-150 transition-transform"></div>
             </div>
             
-            <span className="text-electric-blue font-space-grotesk text-xl">{step.id}</span>
-            <h3 className="font-space-grotesk text-3xl text-white uppercase mt-2 mb-4 group-hover:text-glow transition-all">
+            <span className="text-electric-blue font-oswald text-xl">{step.id}</span>
+            <h3 className="font-oswald text-3xl text-white uppercase mt-2 mb-4 group-hover:text-glow transition-all">
               {step.title}
             </h3>
             <p className="text-concrete font-light">{step.desc}</p>

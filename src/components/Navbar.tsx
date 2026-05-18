@@ -33,7 +33,7 @@ export default function Navbar() {
       >
         <div className="container mx-auto px-6 md:px-12 flex justify-between items-center">
           <Link href="/" className="relative z-50">
-            <h1 className="font-space-grotesk text-2xl md:text-3xl font-bold tracking-tighter text-white uppercase mix-blend-difference">
+            <h1 className="font-oswald text-2xl md:text-3xl font-bold tracking-tighter text-white uppercase mix-blend-difference">
               Arch<span className="text-electric-blue">Studio</span>
             </h1>
           </Link>
@@ -90,7 +90,7 @@ export default function Navbar() {
                   <Link
                     href={link.href}
                     onClick={() => setIsMenuOpen(false)}
-                    className="font-space-grotesk text-4xl font-bold text-white uppercase tracking-widest hover:text-electric-blue transition-colors"
+                    className="font-oswald text-4xl font-bold text-white uppercase tracking-widest hover:text-electric-blue transition-colors"
                   >
                     {link.name}
                   </Link>

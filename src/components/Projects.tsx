@@ -74,7 +74,7 @@ export default function Projects() {
     <section id="projects" ref={sectionRef} className="bg-arch-blue py-32 px-6 md:px-12 relative">
       <div className="container mx-auto">
         <div className="flex justify-between items-end mb-20 border-b border-steel/30 pb-10">
-          <h2 className="font-space-grotesk text-4xl md:text-6xl text-white uppercase tracking-tighter">
+          <h2 className="font-oswald text-4xl md:text-6xl text-white uppercase tracking-tighter">
             Selected <span className="text-electric-blue">Works</span>
           </h2>
           <Link href="#projects" className="hidden md:flex items-center gap-2 text-concrete hover:text-electric-blue transition-colors uppercase tracking-[0.2em] text-sm font-semibold group">
@@ -102,10 +102,10 @@ export default function Projects() {
 
               <div className="mt-8 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
                 <div className="md:col-span-1">
-                  <span className="text-steel font-space-grotesk text-xl">{project.id}</span>
+                  <span className="text-steel font-oswald text-xl">{project.id}</span>
                 </div>
                 <div className="md:col-span-5">
-                  <h3 className="font-space-grotesk text-3xl md:text-5xl text-white uppercase tracking-wide group-hover:text-glow transition-all duration-300">
+                  <h3 className="font-oswald text-3xl md:text-5xl text-white uppercase tracking-wide group-hover:text-glow transition-all duration-300">
                     {project.title}
                   </h3>
                   <p className="text-electric-blue mt-2 uppercase tracking-[0.2em] text-sm">{project.category}</p>

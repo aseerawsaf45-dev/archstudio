@@ -81,7 +81,7 @@ export default function Hero() {
       <div className="relative z-10 h-full flex flex-col justify-center items-center text-center px-6 md:px-12 pt-20">
         <h1 
           ref={titleRef}
-          className="font-space-grotesk text-5xl md:text-7xl lg:text-8xl xl:text-9xl font-bold uppercase tracking-tighter text-white mb-6 max-w-6xl leading-[0.9]"
+          className="font-oswald text-5xl md:text-7xl lg:text-8xl xl:text-9xl font-bold uppercase tracking-tighter text-white mb-6 max-w-6xl leading-[0.9]"
         >
           Designing <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-electric-blue to-white text-glow">
